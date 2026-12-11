@@ -392,6 +392,85 @@ h1, h2, h3 {
   }
 }
 
+/* ---------- Reviews ---------- */
+
+.reviews {
+  display: grid;
+  grid-template-columns: 1.7fr 1fr;
+  gap: 1.75rem;
+  align-items: start;
+  margin-top: 2.5rem;
+}
+
+.review {
+  position: relative;
+  background: var(--teal-pale);
+  border-radius: 6px;
+  padding: 2.25rem 2rem 2rem;
+}
+
+.review::before {
+  content: "\201C";
+  position: absolute;
+  top: 0.4rem;
+  right: 1.5rem;
+  font-family: var(--font-serif);
+  font-size: 6rem;
+  line-height: 1;
+  color: var(--teal-soft);
+}
+
+.review-stars {
+  color: #E4BD62;
+  font-size: 1.15rem;
+  letter-spacing: 0.15em;
+  margin-bottom: 0.9rem;
+}
+
+.review-pull {
+  font-family: var(--font-serif);
+  font-size: clamp(1.4rem, 3vw, 1.75rem);
+  line-height: 1.25;
+  color: var(--slate);
+  margin-bottom: 1rem;
+}
+
+.review blockquote p {
+  font-size: 0.95rem;
+}
+
+.review blockquote p + p {
+  margin-top: 0.85rem;
+}
+
+.review figcaption {
+  margin-top: 1.25rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--teal-line);
+}
+
+.review-name {
+  display: block;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.review-meta {
+  display: block;
+  font-size: 0.8rem;
+  color: var(--mauve);
+}
+
+.review-meta a {
+  color: var(--mauve);
+}
+
+@media (max-width: 860px) {
+  .reviews {
+    grid-template-columns: 1fr;
+  }
+}
+
 /* ---------- About (teal band) ---------- */
 
 .section-teal {
