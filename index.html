@@ -11,10 +11,10 @@
   <meta property="og:title" content="Turn Your Passion for Health into a Thriving Practice">
   <meta property="og:description" content="Business coaching for health coaches. 25 years of business development experience, 200+ clients in year one. Book your free Practice Growth Call.">
   <meta property="og:image" content="https://rickytrigalo1973.github.io/NutritionBusinessCoaching/assets/ricky-kitchen.jpg">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Montserrat:wght@300;400;500;600&family=Sacramento&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css?v=2026-12-11">
+  <link rel="preload" href="fonts/dm-serif-display.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/montserrat-variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="assets/ricky-kitchen-700.jpg" imagesrcset="assets/ricky-kitchen-700.jpg 700w, assets/ricky-kitchen-1000.jpg 1000w" imagesizes="(max-width: 860px) calc(100vw - 2.5rem), 470px" fetchpriority="high">
+  <link rel="stylesheet" href="css/styles.css?v=2026-12-11b">
 </head>
 <body>
   <header class="site-header">
@@ -43,7 +43,11 @@
           <a href="https://l.bttr.to/ptM9N" target="_blank" rel="noopener" class="btn btn-primary">Start the Conversation</a>
         </div>
         <div class="hero-photo">
-          <img src="assets/ricky-kitchen.jpg" alt="Ricky Trigalo smiling at her kitchen counter with fresh vegetables">
+          <img src="assets/ricky-kitchen-1000.jpg"
+               srcset="assets/ricky-kitchen-700.jpg 700w, assets/ricky-kitchen-1000.jpg 1000w"
+               sizes="(max-width: 860px) calc(100vw - 2.5rem), 470px"
+               width="1000" height="666" fetchpriority="high" decoding="async"
+               alt="Ricky Trigalo smiling at her kitchen counter with fresh vegetables">
         </div>
       </div>
     </section>
@@ -123,7 +127,7 @@
     <!-- About -->
     <section id="about" class="section section-teal">
       <div class="section-inner about-grid">
-        <img class="about-photo" src="assets/ricky-portrait.jpg" alt="Portrait of Ricky Trigalo">
+        <img class="about-photo" src="assets/ricky-portrait-sm.jpg" width="500" height="750" loading="lazy" decoding="async" alt="Portrait of Ricky Trigalo">
         <div>
           <p class="eyebrow eyebrow-light">About your coach</p>
           <h2>Hi, I'm Ricky</h2>
@@ -148,6 +152,5 @@
     <p>&copy; 2026 Life Changing Wellness &middot; <a href="https://www.lifechangingwellness.net">lifechangingwellness.net</a></p>
   </footer>
 
-  <script src="js/main.js"></script>
 </body>
 </html>

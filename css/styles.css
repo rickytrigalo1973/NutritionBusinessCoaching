@@ -2,8 +2,41 @@
    Headings: DM Serif Display · Body: Montserrat · Script accent: Sacramento
    (stand-in for the site's Haute Couture) */
 
+/* Self-hosted Latin subsets from Google Fonts (SIL Open Font License) */
+@font-face {
+  font-family: "DM Serif Display";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/dm-serif-display.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "DM Serif Display";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/dm-serif-display-italic.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Montserrat";
+  font-style: normal;
+  font-weight: 300 600;
+  font-display: swap;
+  src: url("../fonts/montserrat-variable.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Sacramento";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/sacramento.woff2") format("woff2");
+}
+
 :root {
-  --teal: #7BAA9F;            /* primary sage teal */
+  --teal: #7BAA9F;           /* primary sage teal */
   --teal-mid: #95BBB2;
   --teal-soft: #AFCCC5;
   --teal-line: #C9DDD8;
@@ -337,7 +370,8 @@ h1, h2, h3 {
 .stat-value {
   display: block;
   font-family: var(--font-serif);
-  font-size: 2.2rem;
+  font-size: clamp(1.6rem, 7vw, 2.2rem);
+  white-space: nowrap;
   color: var(--teal);
   line-height: 1.1;
 }
