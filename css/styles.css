@@ -394,80 +394,136 @@ h1, h2, h3 {
 
 /* ---------- Reviews ---------- */
 
-.reviews {
+/* Matches the "Client Love" slideshow on lifechangingwellness.net */
+
+.reviews-section {
+  padding-top: 5rem;
+  overflow: hidden;
+}
+
+.reviews-band {
+  background: #85B0A6;
+  padding: 3rem 0;
+}
+
+.reviews-panel {
+  background: rgba(224, 235, 232, 0.5);
+  padding: 4.5rem 1.25rem;
+}
+
+.reviews-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
   display: grid;
-  grid-template-columns: 1.7fr 1fr;
-  gap: 1.75rem;
-  align-items: start;
-  margin-top: 2.5rem;
+  grid-template-columns: auto auto 1fr auto;
+  grid-template-areas: "prev mark slides next";
+  align-items: center;
+  column-gap: 2rem;
 }
 
-.review {
-  position: relative;
-  background: var(--teal-pale);
-  border-radius: 6px;
-  padding: 2.25rem 2rem 2rem;
+.rv-prev { grid-area: prev; }
+.rv-next { grid-area: next; }
+.rv-mark { grid-area: mark; }
+.rv-slides { grid-area: slides; }
+
+.rv-arrow {
+  background: none;
+  border: 0;
+  padding: 0.75rem 0.25rem;
+  color: #6A9A8E;
+  cursor: pointer;
+  line-height: 0;
+  transition: color 0.2s ease, transform 0.2s ease;
 }
 
-.review::before {
-  content: "\201C";
-  position: absolute;
-  top: 0.4rem;
-  right: 1.5rem;
-  font-family: var(--font-serif);
-  font-size: 6rem;
-  line-height: 1;
-  color: var(--teal-soft);
-}
-
-.review-stars {
-  color: #E4BD62;
-  font-size: 1.15rem;
-  letter-spacing: 0.15em;
-  margin-bottom: 0.9rem;
-}
-
-.review-pull {
-  font-family: var(--font-serif);
-  font-size: clamp(1.4rem, 3vw, 1.75rem);
-  line-height: 1.25;
+.rv-arrow:hover,
+.rv-arrow:focus-visible {
   color: var(--slate);
-  margin-bottom: 1rem;
 }
 
-.review blockquote p {
-  font-size: 0.95rem;
+.rv-prev:hover { transform: translateX(-3px); }
+.rv-next:hover { transform: translateX(3px); }
+
+.rv-mark {
+  font-family: var(--font-serif);
+  font-size: 16rem;
+  line-height: 1;
+  height: 0.42em;
+  margin-top: -0.1em;
+  overflow: visible;
+  color: #6A9A8E;
 }
 
-.review blockquote p + p {
-  margin-top: 0.85rem;
+/* All slides share one grid cell, so the box keeps the height of the tallest */
+.rv-slides {
+  display: grid;
 }
 
-.review figcaption {
-  margin-top: 1.25rem;
-  padding-top: 1rem;
-  border-top: 1px solid var(--teal-line);
+.rv-slide {
+  grid-area: 1 / 1;
+  align-self: center;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.6s ease, visibility 0.6s ease;
 }
 
-.review-name {
-  display: block;
+.rv-slide.is-active {
+  opacity: 1;
+  visibility: visible;
+}
+
+.rv-slide blockquote p {
   font-weight: 600;
-  color: var(--ink);
+  font-size: 1.05rem;
+  line-height: 1.55;
+  color: #576E7F;
 }
 
-.review-meta {
-  display: block;
-  font-size: 0.8rem;
-  color: var(--mauve);
+.rv-slide figcaption {
+  margin-top: 1.75rem;
+  font-size: 1.05rem;
+  color: #556B7C;
 }
 
-.review-meta a {
-  color: var(--mauve);
+.reviews-script {
+  position: relative;
+  margin-top: -0.42em;
+  font-family: var(--font-script);
+  font-size: clamp(4.5rem, 17vw, 13rem);
+  line-height: 1;
+  text-align: center;
+  white-space: nowrap;
+  color: var(--teal-pale);
+  pointer-events: none;
 }
 
-@media (max-width: 860px) {
-  .reviews {
-    grid-template-columns: 1fr;
+@media (max-width: 720px) {
+  .reviews-panel {
+    padding: 2.75rem 1.25rem 2rem;
+  }
+
+  .reviews-inner {
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas:
+      "mark mark"
+      "slides slides"
+      "prev next";
+    row-gap: 1.25rem;
+  }
+
+  .rv-mark {
+    font-size: 10rem;
+  }
+
+  .rv-prev { justify-self: end; margin-right: 1rem; }
+  .rv-next { justify-self: start; margin-left: 1rem; }
+
+  .rv-slide {
+    align-self: start;
+  }
+
+  .rv-slide blockquote p {
+    font-size: 0.98rem;
   }
 }
 
