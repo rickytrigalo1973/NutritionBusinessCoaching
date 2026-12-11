@@ -398,7 +398,16 @@ h1, h2, h3 {
 
 .reviews-section {
   padding-top: 5rem;
-  overflow: hidden;
+}
+
+.reviews-header {
+  padding: 0 1.25rem;
+  margin-bottom: 2.5rem;
+}
+
+.reviews-header h2 {
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  color: var(--teal);
 }
 
 .reviews-band {
@@ -479,22 +488,37 @@ h1, h2, h3 {
   color: #576E7F;
 }
 
+.rv-stars {
+  color: #E4BD62;
+  font-size: 1.15rem;
+  letter-spacing: 0.15em;
+  margin-bottom: 0.9rem;
+}
+
 .rv-slide figcaption {
-  margin-top: 1.75rem;
-  font-size: 1.05rem;
+  margin-top: 1.5rem;
   color: #556B7C;
 }
 
-.reviews-script {
-  position: relative;
-  margin-top: -0.42em;
-  font-family: var(--font-script);
-  font-size: clamp(4.5rem, 17vw, 13rem);
-  line-height: 1;
-  text-align: center;
-  white-space: nowrap;
-  color: var(--teal-pale);
-  pointer-events: none;
+.rv-name {
+  display: block;
+  font-size: 1.05rem;
+  font-weight: 500;
+}
+
+.rv-meta {
+  display: block;
+  font-size: 0.8rem;
+  margin-top: 0.15rem;
+}
+
+.rv-meta a {
+  color: #556B7C;
+  text-underline-offset: 2px;
+}
+
+.rv-meta a:hover {
+  color: var(--ink);
 }
 
 @media (max-width: 720px) {
