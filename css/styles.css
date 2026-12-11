@@ -172,7 +172,7 @@ h1, h2, h3 {
   background: linear-gradient(rgba(123, 170, 159, 0.94), rgba(149, 187, 178, 0.94)),
               var(--teal);
   color: var(--white);
-  padding: 5rem 1.25rem;
+  padding: 3.5rem 1.25rem;
 }
 
 .hero-inner {
@@ -223,7 +223,7 @@ h1, h2, h3 {
 /* ---------- Sections ---------- */
 
 .section {
-  padding: 5rem 1.25rem;
+  padding: 3rem 1.25rem;
 }
 
 .section-inner {
@@ -278,7 +278,7 @@ h1, h2, h3 {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 1.75rem;
-  margin-top: 2.75rem;
+  margin-top: 2rem;
 }
 
 .phase {
@@ -397,12 +397,12 @@ h1, h2, h3 {
 /* Matches the "Client Love" slideshow on lifechangingwellness.net */
 
 .reviews-section {
-  padding-top: 5rem;
+  padding-top: 3rem;
 }
 
 .reviews-header {
   padding: 0 1.25rem;
-  margin-bottom: 2.5rem;
+  margin-bottom: 1.75rem;
 }
 
 .reviews-header h2 {
@@ -412,12 +412,12 @@ h1, h2, h3 {
 
 .reviews-band {
   background: #85B0A6;
-  padding: 3rem 0;
+  padding: 1.5rem 0;
 }
 
 .reviews-panel {
   background: rgba(224, 235, 232, 0.5);
-  padding: 4.5rem 1.25rem;
+  padding: 2.75rem 1.25rem;
 }
 
 .reviews-inner {
@@ -523,7 +523,7 @@ h1, h2, h3 {
 
 @media (max-width: 720px) {
   .reviews-panel {
-    padding: 2.75rem 1.25rem 2rem;
+    padding: 2rem 1.25rem 1.5rem;
   }
 
   .reviews-inner {
@@ -660,10 +660,14 @@ h1, h2, h3 {
   }
 
   .hero {
-    padding: 4.5rem 1.25rem;
+    padding: 2.5rem 1.25rem;
   }
 
   .section {
-    padding: 3.5rem 1.25rem;
+    padding: 2.25rem 1.25rem;
+  }
+
+  .reviews-section {
+    padding-top: 2.25rem;
   }
 }
